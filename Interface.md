@@ -58,6 +58,7 @@ On first run, the server applies migrations and—if no users exist—exposes a 
 
 # Interface
 
+![alt](https://github.com/jackrizza/provider/blob/main/wiki/interface_landing_http.png)
 **Interface lets you:**
 - **Users:** create, update, delete; change roles (owner/admin/user); enable/disable.
 - **Providers/Plugins:** create, delete, change settings; gate which users/projects can access a provider.
@@ -81,3 +82,20 @@ On first run, the server applies migrations and—if no users exist—exposes a 
 - Keep **owner** accounts scarce; use **admin** for daily ops.
 - Rotate tokens regularly; use least-privilege where applicable.
 - Enable structured logging to audit token and plugin events.
+
+
+
+## images
+
+### Providers
+![alt](https://github.com/jackrizza/provider/blob/main/wiki/interface_providers_http.png)
+
+### Plugins 
+![alt](https://github.com/jackrizza/provider/blob/main/wiki/interface_plugins_http.png)
+
+### Users
+![alt](https://github.com/jackrizza/provider/blob/main/wiki/interface_users_http.png)
+
+### Projects
+![alt](https://github.com/jackrizza/provider/blob/main/wiki/interface_projects_http.png)
+

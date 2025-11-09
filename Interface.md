@@ -1,3 +1,4 @@
+# Summary
 **Interface — HTTP/HTML Admin for Provider**
 
 Interface is the lightweight web console and HTTP layer for Provider. It ships in the same binary and gives you a simple, standalone way to manage users, plugins, and projects, plus issue and revoke authentication tokens used by the TCP server.
